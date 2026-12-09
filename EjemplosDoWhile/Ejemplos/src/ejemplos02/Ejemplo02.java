@@ -44,3 +44,8 @@ public class Ejemplo02 {
         System.out.printf("Listado de Notas\n%s\n", cadenaFinal);
     }
 }
+
+/*
+En el if se agrego el resto de variables que solicita para poder salir del ciclo
+utilizando OR (||) para lograr este cometido
+*/
