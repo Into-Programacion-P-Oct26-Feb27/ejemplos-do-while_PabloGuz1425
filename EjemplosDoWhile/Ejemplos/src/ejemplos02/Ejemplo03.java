@@ -27,6 +27,9 @@ public class Ejemplo03 {
             System.out.println("Ingrese calificaciones");
             nota = entrada.nextDouble();
             
+            cadenaFinal = String.format ("%s%d\n", cadenaFinal, nota);
+            
+            
             
             System.out.println("Ingrese (-111) si desea salir del ciclo ");
             salida = entrada.nextInt();
